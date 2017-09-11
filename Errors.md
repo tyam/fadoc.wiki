@@ -37,3 +37,7 @@ _invalid_
 
 - type declared as a scalar. But the corresponding value cannot be read as string representation of that type.
 - type declared as polymorphic. But the class specified by `__selection` cannot be found.
+
+If the domain object provides validation logic, errors occurred in that is reported as it is from the fadoc converter.  
+To change the error value from a simple string, override `mapError()` method by inheritance.
+
