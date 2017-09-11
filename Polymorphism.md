@@ -14,6 +14,7 @@ class Point implements Shape {
   private $x, $y;
   public function __construct(int $x, int $y) {...}
   public function draw(Graphics $g) {...}
+}
 class Circle implements Shape {
   private $c, $r;
   public function __construct(Point $c, int $r) {...}
