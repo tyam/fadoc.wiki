@@ -3,7 +3,7 @@ English
 - [Validation logics](/tyam/fadoc/wiki/Validation-logics)
 - [Using Factory](/tyam/fadoc/wiki/Using-Factory)
 - [Errors](/tyam/fadoc/wiki/Errors)
-- [Polymorphism](tyam/fadoc/wiki/Polymorphism)
+- [Polymorphism](/tyam/fadoc/wiki/Polymorphism)
 
 Japanese
 - [ホーム](/tyam/fadoc/wiki/%E3%83%9B%E3%83%BC%E3%83%A0)
