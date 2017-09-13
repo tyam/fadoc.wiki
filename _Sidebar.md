@@ -6,6 +6,8 @@ English
 - [Polymorphism](/tyam/fadoc/wiki/Polymorphism)
 - [Index access, Variadic methods, Default value](/tyam/fadoc/wiki/Index-access,-Variadic-methods,-Default-values)
 - [String representation](/tyam/fadoc/wiki/String-representation)
+- [Validating a single value](/tyam/fadoc/wiki/Validating-a-single-value)
+- [Reverse conversion](/tyam/fadoc/wiki/Reverse-conversion)
 
 Japanese
 - [ホーム](/tyam/fadoc/wiki/%E3%83%9B%E3%83%BC%E3%83%A0)
@@ -15,3 +17,5 @@ Japanese
 - [ポリモーフィズム](/tyam/fadoc/wiki/%E3%83%9D%E3%83%AA%E3%83%A2%E3%83%BC%E3%83%95%E3%82%A3%E3%82%BA%E3%83%A0)
 - [添字アクセス、可変長引数、デフォルト値](/tyam/fadoc/wiki/%E6%B7%BB%E5%AD%97%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%80%81%E5%8F%AF%E5%A4%89%E9%95%B7%E5%BC%95%E6%95%B0%E3%80%81%E3%83%87%E3%83%95%E3%82%A9%E3%83%AB%E3%83%88%E5%80%A4)
 - [文字列表現](/tyam/fadoc/wiki/%E6%96%87%E5%AD%97%E5%88%97%E8%A1%A8%E7%8F%BE)
+- [単一値のバリデーション](/tyam/fadoc/wiki/%E5%8D%98%E4%B8%80%E5%80%A4%E3%81%AE%E3%83%90%E3%83%AA%E3%83%87%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3)
+- [逆変換](/tyam/fadoc/wiki/%E9%80%86%E5%A4%89%E6%8F%9B)
